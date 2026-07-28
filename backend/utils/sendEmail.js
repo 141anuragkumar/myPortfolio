@@ -1,0 +1,40 @@
+import nodemailer from 'nodemailer';
+
+let transporter;
+
+function getTransporter() {
+  if (!transporter) {
+    transporter = nodemailer.createTransport({
+      host: process.env.SMTP_HOST,
+      port: Number(process.env.SMTP_PORT) || 587,
+      secure: Number(process.env.SMTP_PORT) === 465,
+      auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
+    });
+  }
+  return transporter;
+}
+
+/**
+ * sendEmail — thin wrapper around Nodemailer. Silently logs (rather than
+ * throws) on failure so a broken SMTP config never breaks the API response
+ * the user is waiting on (e.g. the contact form still saves to Mongo).
+ */
+export default async function sendEmail({ to, subject, html, text }) {
+  if (!process.env.SMTP_USER || !process.env.SMTP_PASS) {
+    console.warn('SMTP not configured — skipping email send. Set SMTP_* in .env to enable.');
+    return { skipped: true };
+  }
+  try {
+    const info = await getTransporter().sendMail({
+      from: `"Anurag's Portfolio" <${process.env.SMTP_USER}>`,
+      to,
+      subject,
+      html,
+      text,
+    });
+    return { sent: true, id: info.messageId };
+  } catch (err) {
+    console.error('Email send failed:', err.message);
+    return { sent: false, error: err.message };
+  }
+}
