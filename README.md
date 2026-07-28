@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Anurag Portfolio
 
 A premium, animated, full-stack portfolio for a final-year B.Tech CSE (AI) student —
@@ -121,3 +122,7 @@ Everything else in your spec — every page, the full admin CRUD, JWT auth inclu
 forgot/reset password, Cloudinary uploads, Nodemailer contact form, all the motion
 primitives (fade/slide/scale/blur/stagger/parallax/cursor glow/counters/typing) — is
 built and wired end-to-end.
+=======
+# myPortfolio
+This is my portfolio, designed specifically for a technical role and built using modern technologies. For the frontend, I utilized React, Tailwind CSS, and DOM v7. For the backend, I used Node.js with Express and MongoDB Atlas with Mongoose. Additionally, I integrated JWT, bcryptjs, and cookie-parser to ensure enhanced security,
+>>>>>>> b2daf271ad39aacab7ffe130dfb07aced0d3b719
