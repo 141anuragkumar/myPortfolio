@@ -76,7 +76,7 @@ export async function forgotPassword(req, res) {
   const { email } = req.body;
   const user = await User.findOne({ email: email?.toLowerCase() });
 
-  // Always return success to avoid leaking which emails have accounts.
+  // Always return success to avoid leasing which emails have accounts.
   if (!user) return res.json({ message: 'If that account exists, a reset email has been sent.' });
 
   const rawToken = crypto.randomBytes(32).toString('hex');

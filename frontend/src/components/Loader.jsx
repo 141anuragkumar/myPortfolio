@@ -41,7 +41,7 @@ export default function Loader({ onComplete }) {
             transition={{ duration: 0.6 }}
             className="font-display text-4xl font-bold text-gradient mb-8"
           >
-            AS.
+            as.
           </motion.div>
           <div className="w-56 h-[3px] rounded-full bg-white/10 overflow-hidden">
             <motion.div

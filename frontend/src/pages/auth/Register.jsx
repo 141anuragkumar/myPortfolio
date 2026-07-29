@@ -41,7 +41,7 @@ export default function Register() {
               <input
                 {...rhfRegister('name', { required: 'Name is required' })}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyan-400/60"
-                placeholder="Anurag Sharma"
+                placeholder="Anurag kumar"
               />
               {errors.name && <p className="text-xs text-red-400 mt-1">{errors.name.message}</p>}
             </div>

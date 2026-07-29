@@ -5,7 +5,7 @@ import { useEffect } from 'react';
  */
 export default function SEO({ title, description }) {
   useEffect(() => {
-    const fullTitle = title ? `${title} · Anurag Sharma` : 'Anurag Sharma — Software Engineer & AI Developer';
+    const fullTitle = title ? `${title} · Anurag kumar` : 'Anurag kumar — Software Engineer & AI Developer';
     document.title = fullTitle;
 
     let meta = document.querySelector('meta[name="description"]');

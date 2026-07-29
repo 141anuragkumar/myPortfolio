@@ -21,7 +21,7 @@ export default function Projects() {
 
   return (
     <>
-      <SEO title="Projects" description="Projects built by Anurag Sharma — full-stack apps, AI systems, and more." />
+      <SEO title="Projects" description="Projects built by Anurag kumar — full-stack apps, AI systems, and more." />
 
       <section className="section">
         <Reveal type="fadeIn">

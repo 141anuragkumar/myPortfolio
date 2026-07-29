@@ -39,10 +39,10 @@ const FALLBACK = [
   {
     _id: '4',
     type: 'research',
-    title: 'Research Assistant — Applied ML Lab',
+    title: 'Research assistant — Applied ML Lab',
     org: 'Your College',
     duration: '2024 — Present',
-    description: 'Assisting on a research paper about transformer efficiency for low-resource NLP tasks.',
+    description: 'assisting on a research paper about transformer efficiency for low-resource NLP tasks.',
   },
 ];
 
@@ -52,7 +52,7 @@ export default function Experience() {
 
   return (
     <>
-      <SEO title="Experience" description="Anurag Sharma's professional experience — internships, freelancing, hackathons, and research." />
+      <SEO title="Experience" description="Anurag kumar's professional experience — internships, freelancing, hackathons, and research." />
 
       <section className="section">
         <Reveal type="fadeIn">

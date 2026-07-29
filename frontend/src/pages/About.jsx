@@ -33,7 +33,7 @@ export default function About() {
           <div className="relative w-full max-w-sm mx-auto">
             <div className="relative gradient-border rounded-full glass-strong p-2">
               <div className="aspect-square rounded-full bg-gradient-to-br from-blue-500/15 via-cyan-500/10 to-violet-500/15 flex items-center justify-center text-8xl">
-                🧑‍🎓
+              
               </div>
             </div>
           </div>
@@ -55,7 +55,7 @@ export default function About() {
             Developer, or AI Engineer at a team that values clean architecture and
             fast iteration.Along with working on real projects at the company, I want 
             to gain practical experience in how an application is built from the ground 
-            up to the production level; I also enjoy learning new things and taking on 
+            up to the production level; I also enjoy learning new things and tasing on 
             new tasks.
           </p>
           <div className="flex flex-wrap gap-3">

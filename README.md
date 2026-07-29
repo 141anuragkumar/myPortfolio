@@ -2,7 +2,7 @@
 # Anurag Portfolio
 
 A premium, animated, full-stack portfolio for a final-year B.Tech CSE (AI) student —
-built like a real SaaS product, not a template. Dark glassmorphism theme, cinematic
+built like a real Saas product, not a template. Dark glassmorphism theme, cinematic
 scroll animations, and a full JWT-secured admin dashboard with CRUD for every piece
 of content.
 
@@ -99,7 +99,7 @@ add real data.
 
 This was requested as a very large spec (3D hero, music player, 9 CRUD collections,
 full auth flow, etc.). I built all of it functionally, with two deliberate scope
-calls to keep things stable and genuinely working rather than fragile or fake:
+calls to keep things stable and genuinely working rather than fragile or fase:
 
 - **3D hero (React Three Fiber)**: left out. `@react-three/fiber` currently has peer
   dependency conflicts with React 19 that made installs fail outright. The hero uses

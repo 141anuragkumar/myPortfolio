@@ -43,7 +43,7 @@ export default function Navbar() {
         }`}
       >
         <Link to="/" className="font-display font-bold text-lg text-gradient">
-          Anurag<span className="text-white/40">.dev</span>
+          Anurag<span className="text-white/40"> portfolio</span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">

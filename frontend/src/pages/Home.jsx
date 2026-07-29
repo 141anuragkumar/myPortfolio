@@ -7,7 +7,7 @@ import TiltCard from '../components/TiltCard';
 import useTyping from '../hooks/useTyping';
 import useCountUp from '../hooks/useCountUp';
 import useApiData from '../hooks/useApiData';
-import { API_BASE } from '../services/api';
+import { API_BasE } from '../services/api';
 
 const ROLES = ['Software Development Engineer', 'Full-Stack Developer', 'AI Engineer'];
 
@@ -32,7 +32,7 @@ export default function Home() {
     <>
       <SEO
         title="Home"
-        description="Anurag Sharma — Final year B.Tech CSE (AI) student building full-stack products and AI systems."
+        description="Anurag kumar — Final year B.Tech CSE (AI) student building full-stack products and AI systems."
       />
 
       {/* ============ HERO ============ */}
@@ -45,7 +45,7 @@ export default function Home() {
               transition={{ delay: 0.1, duration: 0.7 }}
               className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs text-cyan-300 mb-6"
             >
-              <Sparkles size={13} /> Open to SDE · Full-Stack · AI roles
+              <Sparkles size={13} /> Open to SDE · Full-Stack · Java Developement
             </motion.div>
 
             <motion.h1
@@ -54,7 +54,7 @@ export default function Home() {
               transition={{ delay: 0.25, duration: 0.8, ease: [0.16, 0.84, 0.44, 1] }}
               className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.1] mb-4"
             >
-              Hi, I'm <span className="text-gradient">Anurag Sharma</span>
+              Hi, I'm <span className="text-gradient">Anurag</span>
             </motion.h1>
 
             <motion.div
@@ -76,8 +76,7 @@ export default function Home() {
               className="text-gray-400 max-w-lg mb-8 leading-relaxed"
             >
               Final-year B.Tech CSE (AI) student who builds production-grade web apps
-              and applies machine learning to real problems. I care about clean
-              architecture, fast interfaces, and shipping things that actually work.
+              . I care about clean architecture, fast interfaces, and shipping things that actually work.
             </motion.p>
 
             <motion.div
@@ -86,7 +85,7 @@ export default function Home() {
               transition={{ delay: 0.65, duration: 0.7 }}
               className="flex flex-wrap gap-3 mb-8"
             >
-              <a href={`${API_BASE}/resume/download`} className="btn btn-primary">
+              <a href="https://drive.google.com/uc?export=download&id=1U3i2Lk8OBCMwms9xKbE_l1vZKnZMb4gL" className="btn btn-primary">
                 <Download size={16} /> Download Resume
               </a>
               <Link to="/projects" className="btn btn-ghost">
@@ -104,9 +103,9 @@ export default function Home() {
               className="flex gap-3"
             >
               {[
-                { icon: Github, href: 'https://github.com/yourusername' },
-                { icon: Linkedin, href: 'https://linkedin.com/in/yourusername' },
-                { icon: Mail, href: 'mailto:anurag@example.com' },
+                { icon: Github, href: 'https://github.com/141anuragkumar' },
+                { icon: Linkedin, href: 'https://linkedin.com/in/anuragkumar002' },
+                { icon: Mail, href: 'mailto:anuragkumr.dev@gamil.com.com' },
               ].map(({ icon: Icon, href }, i) => (
                 <a
                   key={i}
@@ -130,7 +129,7 @@ export default function Home() {
             <div className="animate-float relative">
               <div className="relative gradient-border rounded-full glass-strong p-2 w-72 h-72 sm:w-80 sm:h-80 overflow-hidden">
                 <div className="w-full h-full rounded-full bg-gradient-to-br from-blue-500/20 via-cyan-500/10 to-violet-500/20 flex items-center justify-center text-7xl">
-                  🧑‍💻
+                  
                 </div>
               </div>
             </div>

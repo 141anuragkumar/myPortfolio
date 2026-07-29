@@ -15,7 +15,7 @@ const FALLBACK_SKILLS = [
   { name: 'REST APIs', category: 'Backend', level: 88, icon: '🔌' },
   { name: 'C++', category: 'Languages', level: 88, icon: '🔷' },
   { name: 'Python', category: 'Languages', level: 85, icon: '🐍' },
-  { name: 'JavaScript', category: 'Languages', level: 90, icon: '📜' },
+  { name: 'Javascript', category: 'Languages', level: 90, icon: '📜' },
   { name: 'MongoDB', category: 'Databases', level: 82, icon: '🍃' },
   { name: 'PostgreSQL', category: 'Databases', level: 74, icon: '🐘' },
   { name: 'TensorFlow', category: 'AI & ML', level: 76, icon: '🧠' },
@@ -65,7 +65,7 @@ export default function Skills() {
 
   return (
     <>
-      <SEO title="Skills" description="Anurag Sharma's technical skill dashboard — frontend, backend, AI/ML, databases, cloud, and tools." />
+      <SEO title="Skills" description="Anurag kumar's technical skill dashboard — frontend, backend, AI/ML, databases, cloud, and tools." />
 
       <section className="section">
         <Reveal type="fadeIn">

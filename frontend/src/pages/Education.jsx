@@ -36,7 +36,7 @@ export default function Education() {
 
   return (
     <>
-      <SEO title="Education" description="Anurag Sharma's academic background — degrees, CGPA, and achievements." />
+      <SEO title="Education" description="Anurag kumar's academic background — degrees, CGPA, and achievements." />
 
       <section className="section">
         <Reveal type="fadeIn">

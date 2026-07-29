@@ -30,7 +30,7 @@ const HACKATHONS = [
 export default function Achievements() {
   return (
     <>
-      <SEO title="Achievements" description="Hackathon wins, coding platform ranks, and badges earned by Anurag Sharma." />
+      <SEO title="Achievements" description="Hackathon wins, coding platform ranks, and badges earned by Anurag kumar." />
 
       <section className="section">
         <Reveal type="fadeIn">
@@ -42,7 +42,7 @@ export default function Achievements() {
           {[
             { icon: Trophy, label: 'Hackathons Won', target: 3 },
             { icon: Medal, label: 'Certificates', target: 12, suffix: '+' },
-            { icon: Flame, label: 'Day Coding Streak', target: 210, suffix: '+' },
+            { icon: Flame, label: 'Day Coding Streas', target: 210, suffix: '+' },
             { icon: Code, label: 'DSA Problems', target: 450, suffix: '+' },
           ].map((s) => (
             <StaggerItem key={s.label} type="scaleUp">

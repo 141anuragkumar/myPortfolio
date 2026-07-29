@@ -30,20 +30,20 @@ export default function Contact() {
 
   return (
     <>
-      <SEO title="Contact" description="Get in touch with Anurag Sharma for opportunities and collaborations." />
+      <SEO title="Contact" description="Get in touch with Anurag kumar for opportunities and collaborations." />
 
       <section className="section grid lg:grid-cols-5 gap-10">
         <Reveal type="slideLeft" className="lg:col-span-2 space-y-6">
           <div>
-            <p className="text-cyan-400 font-display text-sm mb-2">// Get in Touch</p>
+            <p className="text-cyan-400 font-display text-sm mb-2">Get in Touch</p>
             <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Let's build something.</h1>
             <p className="text-gray-400">Open to internships, full-time roles, and interesting collaborations.</p>
           </div>
 
           <div className="space-y-3">
             {[
-              { icon: Mail, label: 'anurag.sharma@example.com', href: 'mailto:anurag.sharma@example.com' },
-              { icon: Phone, label: '+91 98765 43210', href: 'tel:+919876543210' },
+              { icon: Mail, label: 'anuragkumr.dev@gmail.com', href: 'mailto:anuragkumr.dev@gmail.com' },
+              { icon: Phone, label: '+91 7355605534', href: 'tel:+917355605534' },
               { icon: MapPin, label: 'India (open to remote/relocation)', href: null },
             ].map(({ icon: Icon, label, href }) => (
               <div key={label} className="glass rounded-xl p-4 flex items-center gap-3">
@@ -58,10 +58,10 @@ export default function Contact() {
           </div>
 
           <div className="flex gap-3">
-            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="glass p-3 rounded-full hover:border-cyan-400/50 hover:-translate-y-1 transition-all duration-300">
+            <a href="https://github.com/141anuragkumar" target="_blank" rel="noopener noreferrer" className="glass p-3 rounded-full hover:border-cyan-400/50 hover:-translate-y-1 transition-all duration-300">
               <Github size={17} />
             </a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" className="glass p-3 rounded-full hover:border-cyan-400/50 hover:-translate-y-1 transition-all duration-300">
+            <a href="https://linkedin.com/in/anuragkumar002" target="_blank" rel="noopener noreferrer" className="glass p-3 rounded-full hover:border-cyan-400/50 hover:-translate-y-1 transition-all duration-300">
               <Linkedin size={17} />
             </a>
           </div>

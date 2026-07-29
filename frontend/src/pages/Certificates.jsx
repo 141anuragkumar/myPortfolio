@@ -23,7 +23,7 @@ export default function Certificates() {
 
   return (
     <>
-      <SEO title="Certificates" description="Certifications earned by Anurag Sharma across cloud, AI/ML, and web development." />
+      <SEO title="Certificates" description="Certifications earned by Anurag kumar across cloud, AI/ML, and web development." />
 
       <section className="section">
         <Reveal type="fadeIn" className="flex items-end justify-between mb-10 flex-wrap gap-4">

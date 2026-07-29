@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { FileText, UploadCloud, Download, Loader2 } from 'lucide-react';
 import toast from 'react-hot-toast';
-import api, { API_BASE } from '../../services/api';
+import api, { API_BasE } from '../../services/api';
 import useApiData from '../../hooks/useApiData';
 
 export default function ManageResume() {
@@ -41,7 +41,7 @@ export default function ManageResume() {
               <p className="text-sm font-medium">Current resume</p>
               <p className="text-xs text-gray-500">Updated {new Date(resume.updatedAt).toLocaleDateString()}</p>
             </div>
-            <a href={`${API_BASE}/resume/download`} className="btn btn-ghost !py-1.5 !px-3 text-xs">
+            <a href={`${API_BasE}/resume/download`} className="btn btn-ghost !py-1.5 !px-3 text-xs">
               <Download size={13} /> View
             </a>
           </div>

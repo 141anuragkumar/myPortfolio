@@ -7,15 +7,15 @@ export default function Footer() {
       <div className="section !py-12 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="text-center md:text-left">
           <p className="font-display font-bold text-gradient text-lg">Anurag portfolio</p>
-          <p className="text-sm text-gray-500 mt-1">Building software that feels inevitable.</p>
+          <p className="text-sm text-gray-500 mt-1">Building website like professional</p>
         </div>
 
         <div className="flex gap-3">
           {[
-            { icon: Github, href: 'https://github.com/yourusername', label: 'GitHub' },
-            { icon: Linkedin, href: 'https://linkedin.com/in/yourusername', label: 'LinkedIn' },
+            { icon: Github, href: 'https://github.com/141anuragkumar?tab=repositories', label: 'GitHub' },
+            { icon: Linkedin, href: 'https://linkedin.com/in/anuragkumar002', label: 'LinkedIn' },
             { icon: Twitter, href: 'https://twitter.com/yourusername', label: 'Twitter' },
-            { icon: Mail, href: 'mailto:anurag@example.com', label: 'Email' },
+            { icon: Mail, href: 'mailto:anuragkumr.dev@gmail.com', label: 'Email' },
           ].map(({ icon: Icon, href, label }) => (
             <a
               key={label}
@@ -30,7 +30,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <p className="text-xs text-gray-600">© {new Date().getFullYear()} Anurag Sharma · <Link to="/login" className="underline">admin</Link></p>
+        <p className="text-xs text-gray-600">© {new Date().getFullYear()} Anurag kumar<Link to="/login" className="underline"></Link></p>
       </div>
     </footer>
   );
