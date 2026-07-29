@@ -153,10 +153,10 @@ export default function Home() {
       <section className="section !pt-0">
         <Reveal type="scaleUp">
           <div className="glass-strong rounded-3xl p-8 md:p-10 grid grid-cols-2 md:grid-cols-4 gap-8">
-            <Stat label="Projects Built" target={18} suffix="+" />
-            <Stat label="DSA Problems" target={450} suffix="+" />
-            <Stat label="CGPA" target={8.7} />
-            <Stat label="Internships" target={2} />
+            <Stat label="Projects Built" target={5} suffix="+" />
+            <Stat label="DSA Problems" target={50} suffix="+" />
+            <Stat label="CGPA" target={7} />
+            <Stat label="Internships" target={1} />
           </div>
         </Reveal>
       </section>
@@ -194,7 +194,7 @@ export default function Home() {
                           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                         />
                       ) : (
-                        <div className="w-full h-full flex items-center justify-center text-4xl">🚀</div>
+                        <div className="w-full h-full flex items-center justify-center text-4xl"></div>
                       )}
                     </div>
                     <div className="p-5">
