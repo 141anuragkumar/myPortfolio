@@ -2,6 +2,7 @@ import crypto from 'crypto';
 import User from '../models/User.js';
 import { generateToken, setTokenCookie } from '../utils/generateToken.js';
 import sendEmail from '../utils/sendEmail.js';
+import { uploadBufferToCloudinary } from '../config/cloudinary.js';
 
 export async function register(req, res) {
   const { name, email, password, inviteCode } = req.body;
@@ -43,12 +44,13 @@ export async function login(req, res) {
 export async function logout(req, res) {
   res.clearCookie('token');
   res.json({ message: 'Logged out.' });
-}
+}//dumy proflile frame
 
 export async function getMe(req, res) {
   res.json({
-    user: { id: req.user._id, name: req.user.name, email: req.user.email, role: req.user.role },
+    user: { id: req.user._id, name: req.user.name, email: req.user.email, role: req.user.role, avatar: req.user.avatar},
   });
+
 }
 
 export async function updateMe(req, res) {
@@ -57,7 +59,7 @@ export async function updateMe(req, res) {
   if (name) user.name = name;
   if (email) user.email = email;
   await user.save();
-  res.json({ user: { id: user._id, name: user.name, email: user.email, role: user.role } });
+  res.json({ user: { id: user._id, name: user.name, email: user.email, role: user.role, avatar: user.avatar } });
 }
 
 export async function changePassword(req, res) {
@@ -72,6 +74,21 @@ export async function changePassword(req, res) {
   res.json({ message: 'Password updated.' });
 }
 
+export async function uploadAvatar(req, res) {
+  if (!req.file) return res.status(400).json({ message: 'An image file is required.' });
+
+  const result = await uploadBufferToCloudinary(req.file.buffer, 'avatar', 'image');
+  const user = await User.findById(req.user._id);
+  user.avatar = result.secure_url;
+  await user.save();
+
+  res.json({ user: { id: user._id, name: user.name, email: user.email, role: user.role, avatar: user.avatar } });
+}
+
+export async function getPublicProfile(req, res) {
+  const user = await User.findOne({role: 'admin' }).sort({ createdAt: 1});
+  res.json({ name: user?.name || '', avatar: user?.avatar || ''});
+}
 export async function forgotPassword(req, res) {
   const { email } = req.body;
   const user = await User.findOne({ email: email?.toLowerCase() });

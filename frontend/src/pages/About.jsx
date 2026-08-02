@@ -1,3 +1,4 @@
+import useApiData from '../hooks/useApiData';
 import SEO from '../components/SEO';
 import Reveal, { StaggerGroup, StaggerItem } from '../components/Reveal';
 import useCountUp from '../hooks/useCountUp';
@@ -5,6 +6,7 @@ import { GraduationCap, Target, Code2 } from 'lucide-react';
 
 function StatCard({ label, target, suffix = '' }) {
   const [ref, value] = useCountUp(target);
+  const { data: profile } = useApiData('/auth/public-profile', { initial: null });
   return (
     <div ref={ref} className="glass rounded-2xl p-6 text-center">
       <p className="font-display text-3xl font-bold text-gradient">
@@ -31,12 +33,16 @@ export default function About() {
       <section className="section grid lg:grid-cols-2 gap-14 items-center">
         <Reveal type="slideLeft">
           <div className="relative w-full max-w-sm mx-auto">
-            <div className="relative gradient-border rounded-full glass-strong p-2">
-              <div className="aspect-square rounded-full bg-gradient-to-br from-blue-500/15 via-cyan-500/10 to-violet-500/15 flex items-center justify-center text-8xl">
-              
-              </div>
+        <div className="relative gradient-border rounded-full glass-strong p-2">
+          {profile?.avatar ? (
+            <img src={profile.avatar} alt="Anurag Sharma" className="aspect-square w-full rounded-full object-cover" />
+          ) : (
+            <div className="aspect-square rounded-full bg-gradient-to-br from-blue-500/15 via-cyan-500/10 to-violet-500/15 flex items-center justify-center text-8xl">
+              🧑‍🎓
             </div>
-          </div>
+          )}
+        </div>
+      </div>
         </Reveal>
 
         <Reveal type="slideRight">

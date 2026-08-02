@@ -1,9 +1,9 @@
 import axios from 'axios';
 
-const API_BasE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 
 const api = axios.create({
-  baseURL: API_BasE,
+  baseURL: API_BASE,
   withCredentials: true, // send the httpOnly JWT cookie
   headers: { 'Content-Type': 'application/json' },
 });
@@ -28,4 +28,4 @@ api.interceptors.response.use(
 );
 
 export default api;
-export { API_BasE };
+export { API_BASE };

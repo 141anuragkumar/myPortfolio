@@ -7,7 +7,7 @@ import TiltCard from '../components/TiltCard';
 import useTyping from '../hooks/useTyping';
 import useCountUp from '../hooks/useCountUp';
 import useApiData from '../hooks/useApiData';
-import { API_BasE } from '../services/api';
+import { API_BASE } from '../services/api';
 
 const ROLES = ['Software Development Engineer', 'Full-Stack Developer', 'AI Engineer'];
 
@@ -26,6 +26,7 @@ function Stat({ label, target, suffix = '' }) {
 
 export default function Home() {
   const typed = useTyping(ROLES);
+  const { data: profile } = useApiData('/auth/public-profile', { initial: null });
   const { data: projects, loading } = useApiData('/projects?featured=true&limit=3');
 
   return (
@@ -127,12 +128,12 @@ export default function Home() {
             className="relative flex justify-center"
           >
             <div className="animate-float relative">
-              <div className="relative gradient-border rounded-full glass-strong p-2 w-72 h-72 sm:w-80 sm:h-80 overflow-hidden">
-                <div className="w-full h-full rounded-full bg-gradient-to-br from-blue-500/20 via-cyan-500/10 to-violet-500/20 flex items-center justify-center text-7xl">
-                  
-                </div>
+            <div className="relative gradient-border rounded-full glass-strong p-2 w-72 h-72 sm:w-80 sm:h-80 overflow-hidden">
+              <div className="w-full h-full rounded-full bg-gradient-to-br from-blue-500/20 via-cyan-500/10 to-violet-500/20 flex items-center justify-center text-7xl">
+                
               </div>
             </div>
+          </div>
           </motion.div>
         </div>
 

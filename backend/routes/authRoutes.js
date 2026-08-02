@@ -1,8 +1,10 @@
+import upload from '../middleware/upload.js' // for image 
 import { Router } from 'express';
 import { body } from 'express-validator';
 import * as authController from '../controllers/authController.js';
 import { protect } from '../middleware/auth.js';
 import validate from '../middleware/validate.js';
+
 
 const router = Router();
 
@@ -43,4 +45,6 @@ router.post(
   authController.resetPassword
 );
 
+router.get('/public-profile', authController.getPublicProfile);
+router.post('/avatar', protect, upload.single('avatar'), authController.uploadAvatar);
 export default router;
