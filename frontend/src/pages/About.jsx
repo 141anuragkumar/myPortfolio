@@ -35,7 +35,7 @@ export default function About() {
           <div className="relative w-full max-w-sm mx-auto">
         <div className="relative gradient-border rounded-full glass-strong p-2">
           {profile?.avatar ? (
-            <img src={profile.avatar} alt="Anurag Sharma" className="aspect-square w-full rounded-full object-cover" />
+            <img src={profile.avatar} alt="Anurag kumar" className="aspect-square w-full rounded-full object-cover" />
           ) : (
             <div className="aspect-square rounded-full bg-gradient-to-br from-blue-500/15 via-cyan-500/10 to-violet-500/15 flex items-center justify-center text-8xl">
               🧑‍🎓
