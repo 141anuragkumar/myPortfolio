@@ -9,9 +9,10 @@ export async function getCertificates(req, res) {
 export async function createCertificate(req, res) {
   const body = { ...req.body };
   if (req.file) {
-    const result = await uploadBufferToCloudinary(req.file.buffer, 'certificates');
-    body.image = result.secure_url;
+    const isPdf = req.file.mimetype === 'application/pdf' || req.file.originalname.toLowerCase().endsWith('.pdf');
+    const result = await uploadBufferToCloudinary(req.file.buffer, 'certificates', isPdf ? 'raw' : 'image');
     body.fileUrl = result.secure_url;
+    if (!isPdf) body.image = result.secure_url;
   }
   const item = await Certificate.create(body);
   res.status(201).json({ data: item });
@@ -20,9 +21,10 @@ export async function createCertificate(req, res) {
 export async function updateCertificate(req, res) {
   const body = { ...req.body };
   if (req.file) {
-    const result = await uploadBufferToCloudinary(req.file.buffer, 'certificates');
-    body.image = result.secure_url;
+    const isPdf = req.file.mimetype === 'application/pdf' || req.file.originalname.toLowerCase().endsWith('.pdf');
+    const result = await uploadBufferToCloudinary(req.file.buffer, 'certificates', isPdf ? 'raw' : 'image');
     body.fileUrl = result.secure_url;
+    if (!isPdf) body.image = result.secure_url;
   }
   const item = await Certificate.findByIdAndUpdate(req.params.id, body, { new: true, runValidators: true });
   if (!item) return res.status(404).json({ message: 'Certificate not found.' });
