@@ -100,10 +100,15 @@ export default function Navbar() {
       <AnimatePresence>
         {open && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden max-w-6xl mx-auto mt-2 glass-strong rounded-2xl overflow-hidden"
+          initial={{ opacity: 0, height: 0 }}
+          animate={{ opacity: 1, height: 'auto' }}
+          exit={{ opacity: 0, height: 0 }}
+          className="lg:hidden max-w-6xl mx-auto mt-2 rounded-2xl overflow-hidden border border-white/10"
+          style={{
+            background: 'rgba(15, 19, 28, 0.9)',
+            backdropFilter: 'blur(15px)',
+            WebkitBackdropFilter: 'blur(15px)',
+          }}
           >
             <div className="flex flex-col p-4 gap-1">
               {LINKS.map((l) => (
