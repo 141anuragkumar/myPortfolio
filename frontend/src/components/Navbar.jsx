@@ -42,9 +42,9 @@ export default function Navbar() {
       scrolled ? 'shadow-lg shadow-black/20' : ''
       }`}
       style={{
-        background: 'rgba(15, 19, 28, 0.55)',
-        backdropFilter: 'blur(20px)',
-        WebkitBackdropFilter: 'blur(20px)',
+        background: 'rgba(15, 19, 28, 0.50)',
+        backdropFilter: 'blur(15px)',
+        WebkitBackdropFilter: 'blur(15px)',
       }}
       >
         <Link to="/" className="font-display font-bold text-lg text-gradient">
