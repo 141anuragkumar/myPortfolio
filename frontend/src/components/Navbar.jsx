@@ -105,7 +105,7 @@ export default function Navbar() {
           exit={{ opacity: 0, height: 0 }}
           className="lg:hidden max-w-6xl mx-auto mt-2 rounded-2xl overflow-hidden border border-white/10"
           style={{
-            background: 'rgba(15, 19, 28, 0.9)',
+            background: 'rgba(15, 19, 28, 0.50)',
             backdropFilter: 'blur(15px)',
             WebkitBackdropFilter: 'blur(15px)',
           }}
