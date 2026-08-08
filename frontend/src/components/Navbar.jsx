@@ -38,10 +38,14 @@ export default function Navbar() {
       className="fixed top-0 left-0 right-0 z-50 px-4 pt-4"
     >
       <div
-    
-        className={`max-w-6xl mx-auto flex items-center justify-between rounded-2xl px-5 py-3 transition-all duration-500 glass-strong ${
-        scrolled ? 'shadow-lg shadow-black/20' : ''
-        }`}
+        className={`max-w-6xl mx-auto flex items-center justify-between rounded-2xl px-5 py-3 transition-all duration-500 border border-white/10 ${
+      scrolled ? 'shadow-lg shadow-black/20' : ''
+      }`}
+      style={{
+        background: 'rgba(15, 19, 28, 0.55)',
+        backdropFilter: 'blur(20px)',
+        WebkitBackdropFilter: 'blur(20px)',
+      }}
       >
         <Link to="/" className="font-display font-bold text-lg text-gradient">
           Anurag<span className="text-white/40"> portfolio</span>
