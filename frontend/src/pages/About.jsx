@@ -1,12 +1,11 @@
-import useApiData from '../hooks/useApiData';
 import SEO from '../components/SEO';
 import Reveal, { StaggerGroup, StaggerItem } from '../components/Reveal';
 import useCountUp from '../hooks/useCountUp';
+import useApiData from '../hooks/useApiData';
 import { GraduationCap, Target, Code2 } from 'lucide-react';
 
 function StatCard({ label, target, suffix = '' }) {
   const [ref, value] = useCountUp(target);
-  const { data: profile } = useApiData('/auth/public-profile', { initial: null });
   return (
     <div ref={ref} className="glass rounded-2xl p-6 text-center">
       <p className="font-display text-3xl font-bold text-gradient">
@@ -26,6 +25,7 @@ const TIMELINE = [
 ];
 
 export default function About() {
+  const { data: profile } = useApiData('/auth/public-profile', { initial: null });
   return (
     <>
       <SEO title="About" description="Learn more about Anurag Kumar — education, goals, and journey into software engineering and AI." />
