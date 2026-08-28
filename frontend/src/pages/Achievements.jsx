@@ -15,7 +15,7 @@ function CounterCard({ icon: Icon, label, target, suffix = '' }) {
 }
 
 const PLATFORMS = [
-  { name: 'LeetCode', handle: '@yourhandle', stat: '20+ solved', color: 'from-orange-500/20 to-yellow-500/20' },
+  { name: 'LeetCode', handle: '@anuragku', stat: '20+ solved', color: 'from-orange-500/20 to-yellow-500/20' },
   // { name: 'Codeforces', handle: '@yourhandle', stat: 'Specialist', color: 'from-blue-500/20 to-violet-500/20' },
   // { name: 'GeeksforGeeks', handle: '@yourhandle', stat: 'Rank 1,200', color: 'from-green-500/20 to-emerald-500/20' },
   // { name: 'HackerRank', handle: '@yourhandle', stat: '5★ in C++', color: 'from-emerald-500/20 to-cyan-500/20' },
@@ -40,10 +40,10 @@ export default function Achievements() {
 
         <StaggerGroup className="grid grid-cols-2 md:grid-cols-4 gap-5 mb-16" stagger={0.08}>
           {[
-            { icon: Trophy, label: 'Hackathons Won', target: 3 },
-            { icon: Medal, label: 'Certificates', target: 12, suffix: '+' },
-            { icon: Flame, label: 'Day Coding Streas', target: 210, suffix: '+' },
-            { icon: Code, label: 'DSA Problems', target: 450, suffix: '+' },
+            { icon: Trophy, label: 'Hackathons Won', target: 1 },
+            { icon: Medal, label: 'Certificates', target: 150, suffix: '+' },
+            { icon: Flame, label: 'problem solved', target:25, suffix: '+' },
+            { icon: Code, label: 'DSA Problems', target: 25, suffix: '+' },
           ].map((s) => (
             <StaggerItem key={s.label} type="scaleUp">
               <CounterCard {...s} />

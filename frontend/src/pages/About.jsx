@@ -82,9 +82,9 @@ export default function About() {
         <StaggerGroup className="grid grid-cols-2 md:grid-cols-4 gap-4" stagger={0.1}>
           {[
             { label: 'Projects', target: 3, suffix: '+' },
-            { label: 'Certificates', target: 10, suffix: '+' },
-            { label: 'DSA Problems', target: 20, suffix: '+' },
-            { label: 'Virtual Internships', target: 2 },
+            { label: 'Certificates', target:11, suffix: '+' },
+            { label: 'DSA Problems', target: 15, suffix: '+' },
+            { label: 'Virtual Internships', target: 1 },
           ].map((s) => (
             <StaggerItem key={s.label} type="scaleUp">
               <StatCard {...s} />
