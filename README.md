@@ -59,7 +59,7 @@ Runs at `http://localhost:5000`. Health check: `GET /api/health`.
 ```bash
 cd frontend
 npm install
-cp .env.example .env   # VITE_API_URL=http://localhost:5000/api
+cp .env.example .env  
 npm run dev
 ```
 
