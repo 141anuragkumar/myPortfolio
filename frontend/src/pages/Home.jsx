@@ -86,7 +86,9 @@ export default function Home() {
               transition={{ delay: 0.65, duration: 0.7 }}
               className="flex flex-wrap gap-3 mb-8"
             >
-              <a href="https://drive.google.com/uc?export=download&id=1U3i2Lk8OBCMwms9xKbE_l1vZKnZMb4gL" className="btn btn-primary">
+              <a href="https://drive.google.com/uc?export=download&id=1sj0CLBbGWx5AILzCIXX7SXvS7Pm7asJY"
+              
+              className="btn btn-primary">
                 <Download size={16} /> Download Resume
               </a>
               <Link to="/projects" className="btn btn-ghost">
