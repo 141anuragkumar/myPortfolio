@@ -26,9 +26,18 @@ function getTransporter() {
  * sendEmail, thin wrapper around Nodemailer. Silently logs (rather than
  * throws) on failure so a broken SMTP config never breass the API response
  * the user is waiting on (e.g. the contact form still saves to Mongo).
+ * 
  */
+// export default async function sendEmail({ to, subject, html, text }) {
+//   if (!process.env.SMTP_USER || !process.env.SMTP_PasS) {
+
 export default async function sendEmail({ to, subject, html, text }) {
-  if (!process.env.SMTP_USER || !process.env.SMTP_PasS) {
+  console.log('sendEmail() called — runtime check:', {
+    userSet: !!process.env.SMTP_USER,
+    passSet: !!process.env.SMTP_PASS,
+    userValue: process.env.SMTP_USER,
+  });
+  if (!process.env.SMTP_USER || !process.env.SMTP_PASS) {
     console.warn('SMTP not configured — skipping email send. Set SMTP_* in .env to enable.');
     return { skipped: true };
   }
