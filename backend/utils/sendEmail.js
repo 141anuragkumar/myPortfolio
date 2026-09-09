@@ -42,15 +42,17 @@ export default async function sendEmail({ to, subject, html, text }) {
     return { skipped: true };
   }
   try {
-    const info = await getTransporter().sendMail({
-      from: `"Anurag's Portfolio" <${process.env.SMTP_USER}>`,
-      to,
-      subject,
-      html,
-      text,
-    });
-    return { sent: true, id: info.messageId };
-  } catch (err) {
+  const info = await getTransporter().sendMail({
+    from: `"Anurag's Portfolio" <${process.env.SMTP_USER}>`,
+    to,
+    subject,
+    html,
+    text,
+  });
+  console.log('Email sent successfully:', info.messageId);
+  return { sent: true, id: info.messageId };
+} catch (err) {
+  
     console.error('Email send failed:', err.message);
     return { sent: false, error: err.message };
   }
