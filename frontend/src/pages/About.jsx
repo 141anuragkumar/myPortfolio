@@ -33,7 +33,7 @@ export default function About() {
       <section className="section grid lg:grid-cols-2 gap-14 items-center">
         <Reveal type="slideLeft">
           <div className="relative w-full max-w-sm mx-auto">
-        <div className="relative gradient-border rounded-full glass-strong p-2">
+        <div className="relative border border-white/15 rounded-full glass-strong p-2">
           {profile?.avatar ? (
             <img src={profile.avatar} alt="Anurag kumar" className="aspect-square w-full rounded-full object-cover" />
           ) : (
