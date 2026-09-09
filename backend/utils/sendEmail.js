@@ -1,5 +1,13 @@
 import nodemailer from 'nodemailer';
 
+console.log('SMTP env check:', {
+  host: process.env.SMTP_HOST,
+  user: process.env.SMTP_USER,
+  hasPass: !!process.env.SMTP_PASS,
+  passLength: process.env.SMTP_PASS?.length,
+  receiver: process.env.CONTACT_RECEIVER_EMAIL,
+});
+
 let transporter;
 
 function getTransporter() {
@@ -15,7 +23,7 @@ function getTransporter() {
 }
 
 /**
- * sendEmail — thin wrapper around Nodemailer. Silently logs (rather than
+ * sendEmail, thin wrapper around Nodemailer. Silently logs (rather than
  * throws) on failure so a broken SMTP config never breass the API response
  * the user is waiting on (e.g. the contact form still saves to Mongo).
  */
