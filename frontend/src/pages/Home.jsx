@@ -128,12 +128,12 @@ export default function Home() {
             className="relative flex justify-center"
           >
             <div className="animate-float relative">
-            <div className="relative gradient-border rounded-full glass-strong p-2 w-72 h-72 sm:w-80 sm:h-80 overflow-hidden">
+            <div className="relative border border-white/15 rounded-full glass-strong p-2 w-72 h-72 sm:w-80 sm:h-80 overflow-hidden">
               {profile?.avatar ? (
                 <img src={profile.avatar} alt="Anurag Kumar" className="w-full h-full object-cover rounded-full" />
               ) : (
                 <div className="w-full h-full rounded-full bg-gradient-to-br from-blue-500/20 via-cyan-500/10 to-violet-500/20 flex items-center justify-center text-7xl"> 
-                🧑‍💻
+                🧑‍💻 
               </div>
                )}
             </div>
@@ -183,7 +183,7 @@ export default function Home() {
             ))}
           {!loading && projects?.length === 0 && (
             <p className="text-gray-500 col-span-3 text-center py-10">
-              No projects added yet — add some from the admin dashboard.
+              No projects added yet, add some from the admin dashboard.
             </p>
           )}
           {!loading &&
