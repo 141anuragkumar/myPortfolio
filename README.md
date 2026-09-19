@@ -1,5 +1,3 @@
-
-<<<<<<< HEAD
 # Anurag Portfolio
 Click here to visit my portfolio
 https://anuragprofiledev.vercel.app/
@@ -127,5 +125,4 @@ primitives (fade/slide/scale/blur/stagger/parallax/cursor glow/counters/typing) 
 built and wired end-to-end.
 =======
 # myPortfolio
-This is my portfolio, designed specifically for a technical role and built using modern technologies. For the frontend, I utilized React, Tailwind CSS, and DOM v7. For the backend, I used Node.js with Express and MongoDB Atlas with Mongoose. Additionally, I integrated JWT, bcryptjs, and cookie-parser to ensure enhanced security,
->>>>>>> b2daf271ad39aacab7ffe130dfb07aced0d3b719
+This is my portfolio, designed specifically for a technical role and built using modern technologies. For the frontend, I utilized React, Tailwind CSS, and DOM v7. For the backend, I used Node.js with Express and MongoDB Atlas with Mongoose. Additionally, I integrated JWT, bcryptjs.
