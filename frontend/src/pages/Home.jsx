@@ -9,7 +9,7 @@ import useCountUp from '../hooks/useCountUp';
 import useApiData from '../hooks/useApiData';
 import { API_BASE } from '../services/api';
 
-const ROLES = ['Software Development Engineer', 'Full-Stack Developer', 'AI Engineer'];
+const ROLES = ['Software Development Engineer', 'Full-Stack Developer', 'Java developer'];
 
 function Stat({ label, target, suffix = '' }) {
   const [ref, value] = useCountUp(target);
@@ -33,7 +33,7 @@ export default function Home() {
     <>
       <SEO
         title="Home"
-        description="Anurag kumar — Final year B.Tech CSE (AI) student building full-stack products and AI systems."
+        description="Anurag kumar — Final year B.Tech CSE (AI) student building full-stack products."
       />
 
       {/* ============ HERO ============ */}
